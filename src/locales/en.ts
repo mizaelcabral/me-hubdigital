@@ -10,6 +10,8 @@ const en: TranslationDictionary = {
     abblaTitle: "Project Abbla — Omnichannel CRM Software | ME Hubdigital",
     quraTitle: "Qura Digital ID Wallet Software — ME Hubdigital",
     rootcareTitle: "Medical Consultation Software — RootCare | ME Hubdigital",
+    hemplusTitle:
+      "Hemplus Wellness — E-commerce, Brand Identity & Labels | ME Hubdigital",
     blogAiTitle:
       "How AI Agents Reduce Costs in Web Operations — ME Hubdigital",
     blogAiDescription:
@@ -54,6 +56,9 @@ const en: TranslationDictionary = {
     rootcareTitle: "Medical Consultation Software",
     rootcareContent:
       "Complete telemedicine and humanized clinical care ecosystem integrating agile appointment scheduling, secure medical records, and continuous medical follow-up.",
+    hemplusTitle: "Hemplus Wellness",
+    hemplusContent:
+      "High-conversion e-commerce website development, complete visual identity creation, and product label design for the Hemplus Wellness product line.",
   },
   homeBanner: {
     softwareAi: "SOFTWARE & AI",
@@ -380,6 +385,8 @@ const en: TranslationDictionary = {
     quraLine2: "ID Wallet",
     rootcareLine1: "Medical",
     rootcareLine2: "Telehealth App",
+    hemplusLine1: "Hemplus E-commerce",
+    hemplusLine2: "& Product Labels",
     lmsLine1: "LMS Web",
     lmsLine2: "Application",
     brandLine1: "Brand Identity",
@@ -606,6 +613,57 @@ const en: TranslationDictionary = {
       {
         title: "Continuous Care & Patient Support",
         desc: "Active post-consultation support network to monitor patient progress, answer questions, and ensure safe treatment adherence.",
+      },
+    ],
+  },
+  hemplus: {
+    h1: "E-commerce, Brand Identity & Product Label Design",
+    p1: "For Hemplus Wellness, we led a complete 360° project combining brand positioning, premium packaging and label design, and the development of a custom e-commerce website. The project was crafted to convey botanical purity, modern sophistication, and scientific trust across every touchpoint—from the physical bottle in the customer's hand to the online shopping journey.",
+    h2: "Hemplus Project Deliverables",
+    p2: "An integrated solution combining branding, print-ready commercial product labels, and a high-performance, conversion-focused online store.",
+    bullets: [
+      "Fast, responsive e-commerce website optimized for conversion and SEO",
+      "Complete visual identity with botanical color palette, typography, and brand guidelines",
+      "Custom label and packaging design across the entire Hemplus Wellness product line",
+    ],
+    metaSegment: "Industry",
+    metaSegmentVal: "Wellness,\nE-commerce & Branding",
+    metaWebsite: "Official Website",
+    metaTech: "Deliverables",
+    metaTechVal: "E-commerce, Visual\nIdentity & Labels",
+    overviewTitle: "Project Overview",
+    overviewP1:
+      "The natural wellness market demands brands that project immediate credibility and aesthetic excellence. Our team crafted Hemplus Wellness's visual identity from the ground up—from logo mark and graphic language to label information architecture—balancing regulatory clarity, effortless legibility, and standout visual appeal both on shelf and online.",
+    overviewP2:
+      "In parallel, we engineered hempluswellness.com with a relentless focus on user experience, visually rich product pages, ultra-fast mobile loading, and a frictionless checkout flow. The result is a cohesive digital storefront that faithfully mirrors the premium quality of the physical products.",
+    visitBtn: "Visit Project Website",
+    quote:
+      "When visual identity, memorable product labels, and a high-performance e-commerce store work in harmony, a brand earns instant trust and scales sales consistently.",
+    quoteAuthor: "- HEMPLUS WELLNESS TEAM",
+    resultsTitle: "Achieved Results",
+    resultsP1:
+      "The unified launch of the new visual identity, proprietary labels, and e-commerce storefront immediately elevated Hemplus Wellness's perceived brand value. Visual consistency between physical bottles and the online store reduced purchase friction and strengthened brand recall across digital campaigns.",
+    resultsP2:
+      "Powered by a modern web architecture and mobile-first storefront, the platform operates with smooth navigation, high speed, and a scalable structure ready for upcoming product releases—positioning Hemplus Wellness as a visual and commercial benchmark in its category.",
+    exploreBtn: "Explore Hemplus Wellness",
+    processSub: "Creative & Development Process",
+    processTitle: "Hemplus Delivery Methodology",
+    processSteps: [
+      {
+        title: "Brand Immersion & Positioning",
+        desc: "Wellness market research, audience analysis, and visual territory definition to position Hemplus with sophistication and authenticity.",
+      },
+      {
+        title: "Visual Identity & Graphic System",
+        desc: "Creation of logo, color palette, typography, and cohesive graphic elements adaptable to both digital platforms and physical materials.",
+      },
+      {
+        title: "Product Label & Packaging Design",
+        desc: "End-to-end label design for the product line with clear information hierarchy, premium finishes, and print-ready production files.",
+      },
+      {
+        title: "UI/UX & E-commerce Development",
+        desc: "Prototyping and engineering of hempluswellness.com focused on speed, immersive product showcases, mobile responsiveness, and high conversion.",
       },
     ],
   },

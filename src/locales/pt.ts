@@ -8,6 +8,8 @@ const pt = {
     abblaTitle: "Projeto Abbla — Software CRM Atendimento | ME Hubdigital",
     quraTitle: "Software ID Carteira Qura — ME Hubdigital",
     rootcareTitle: "Software de Consulta Médica — RootCare | ME Hubdigital",
+    hemplusTitle:
+      "Hemplus Wellness — E-commerce, Identidade Visual & Rótulos | ME Hubdigital",
     blogAiTitle:
       "Como Agentes de IA Reduzem Custos em Operações Web — ME Hubdigital",
     blogAiDescription:
@@ -52,6 +54,9 @@ const pt = {
     rootcareTitle: "Software de Consulta Médica",
     rootcareContent:
       "Ecossistema completo de telemedicina e acolhimento clínico humanizado, integrando agendamento ágil de consultas, prontuário seguro e acompanhamento médico contínuo.",
+    hemplusTitle: "Hemplus Wellness",
+    hemplusContent:
+      "Criação do website e-commerce de alta conversão, desenvolvimento completo de identidade visual e design de rótulos para a linha de produtos da Hemplus Wellness.",
   },
   homeBanner: {
     softwareAi: "SOFTWARE & IA",
@@ -378,6 +383,8 @@ const pt = {
     quraLine2: "Carteira Qura",
     rootcareLine1: "Software de",
     rootcareLine2: "Consulta Médica",
+    hemplusLine1: "E-commerce &",
+    hemplusLine2: "Rótulos Hemplus",
     lmsLine1: "Aplicação",
     lmsLine2: "Web LMS",
     brandLine1: "Identidade",
@@ -604,6 +611,57 @@ const pt = {
       {
         title: "Acolhimento Contínuo & Suporte ao Paciente",
         desc: "Rede ativa de suporte e acompanhamento pós-consulta para monitoramento da evolução do paciente, suporte a dúvidas e garantia de adesão segura ao tratamento prescrito.",
+      },
+    ],
+  },
+  hemplus: {
+    h1: "E-commerce, Identidade Visual & Design de Rótulos",
+    p1: "Para a Hemplus Wellness, conduzimos um projeto completo 360º unindo posicionamento de marca, design de embalagens e rótulos de alto padrão e o desenvolvimento de um website e-commerce sob medida. A proposta nasceu com o objetivo de transmitir pureza, sofisticação botânica e confiança científica em cada ponto de contato — da embalagem física na mão do consumidor até a jornada de compra online.",
+    h2: "Entregas do Projeto Hemplus",
+    p2: "Solução integrada de branding, rótulos comerciais prontos para impressão e loja virtual de alta performance orientada à conversão.",
+    bullets: [
+      "Website e-commerce responsivo, veloz e otimizado para conversão e SEO",
+      "Identidade visual completa com paleta botânica, tipografia e manual de marca",
+      "Design de rótulos e embalagens para toda a linha de produtos Hemplus Wellness",
+    ],
+    metaSegment: "Segmento",
+    metaSegmentVal: "Wellness,\nE-commerce & Branding",
+    metaWebsite: "Website Oficial",
+    metaTech: "Entregas",
+    metaTechVal: "E-commerce, Identidade\nVisual & Rótulos",
+    overviewTitle: "Visão Geral do Projeto",
+    overviewP1:
+      "O mercado de bem-estar natural exige marcas que transmitam credibilidade imediata e excelência estética. Nossa equipe desenhou a identidade visual da Hemplus Wellness desde a concepção do símbolo e da linguagem gráfica até a arquitetura informacional dos rótulos — equilibrando clareza regulatória, leitura impecável e forte apelo visual em prateleira e no ambiente digital.",
+    overviewP2:
+      "Em paralelo, desenvolvemos o e-commerce hempluswellness.com com foco total em experiência do usuário, páginas de produto ricas em detalhes visuais, carregamento ultrarrápido em dispositivos móveis e fluxo de checkout simplificado. O resultado é uma presença digital coesa que reflete com fidelidade a qualidade premium dos produtos físicos.",
+    visitBtn: "Visitar Site do Projeto",
+    quote:
+      "Quando identidade visual, rótulos memoráveis e um e-commerce de alta performance caminham juntos, a marca conquista confiança instantânea e escala suas vendas com consistência.",
+    quoteAuthor: "- EQUIPE HEMPLUS WELLNESS",
+    resultsTitle: "Resultados Alcançados",
+    resultsP1:
+      "O lançamento unificado da nova identidade visual, dos rótulos proprietários e do e-commerce elevou imediatamente a percepção de valor da Hemplus Wellness. A consistência estética entre os frascos físicos e a loja virtual reduziu o atrito na decisão de compra e fortaleceu o reconhecimento da marca em campanhas digitais.",
+    resultsP2:
+      "Com uma arquitetura web moderna e vitrine otimizada para mobile, a plataforma passou a operar com alto desempenho, navegação fluida e estrutura escalável para novos lançamentos da linha de produtos, consolidando a Hemplus Wellness como referência visual e comercial no segmento.",
+    exploreBtn: "Conhecer a Hemplus Wellness",
+    processSub: "Processo Criativo & Desenvolvimento",
+    processTitle: "Metodologia de Entrega Hemplus",
+    processSteps: [
+      {
+        title: "Imersão de Marca & Posicionamento",
+        desc: "Estudo do mercado de wellness, análise de público-alvo e definição do território visual para posicionar a Hemplus com sofisticação e autenticidade.",
+      },
+      {
+        title: "Identidade Visual & Sistema Gráfico",
+        desc: "Criação de logotipo, paleta cromática, tipografia e elementos visuais coesos aplicáveis tanto ao universo digital quanto aos materiais físicos.",
+      },
+      {
+        title: "Design de Rótulos & Embalagens",
+        desc: "Desenvolvimento completo dos rótulos da linha de produtos com hierarquia clara de informações, acabamentos premium e arquivos fechados para produção gráfica.",
+      },
+      {
+        title: "UI/UX & Desenvolvimento E-commerce",
+        desc: "Prototipagem e implementação da loja virtual hempluswellness.com com foco em velocidade, vitrine imersiva, responsividade mobile e alta conversão.",
       },
     ],
   },

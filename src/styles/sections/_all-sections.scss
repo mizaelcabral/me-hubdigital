@@ -2521,8 +2521,13 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 30px;
-    flex-wrap: wrap;
+    gap: 20px;
+    flex-wrap: nowrap;
+    height: 100%;
+    .content {
+      flex: 1;
+      min-width: 0;
+    }
     h5 {
       position: relative;
       padding-left: 20px;
@@ -2542,9 +2547,12 @@
     p {
       color: #757575;
       margin-top: 12px;
+      line-height: 1.45;
+      white-space: pre-line;
     }
     .thumb {
       @include box(100px);
+      flex-shrink: 0;
       background-color: var(--primary-color);
       border-radius: 5px;
     }
