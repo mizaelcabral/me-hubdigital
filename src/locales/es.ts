@@ -386,7 +386,7 @@ const es: TranslationDictionary = {
     rootcareLine1: "Software de",
     rootcareLine2: "Consulta Médica",
     hemplusLine1: "E-commerce y",
-    hemplusLine2: "Etiquetas Hemplus",
+    hemplusLine2: "Identidad Visual",
     lmsLine1: "Aplicación",
     lmsLine2: "Web LMS",
     brandLine1: "Identidad",

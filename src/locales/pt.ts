@@ -384,7 +384,7 @@ const pt = {
     rootcareLine1: "Software de",
     rootcareLine2: "Consulta Médica",
     hemplusLine1: "E-commerce &",
-    hemplusLine2: "Rótulos Hemplus",
+    hemplusLine2: "Identidade Visual",
     lmsLine1: "Aplicação",
     lmsLine2: "Web LMS",
     brandLine1: "Identidade",
