@@ -18,13 +18,14 @@ const ProjectMain = () => {
 
   useEffect(() => {
     const ele = slider.current;
+    if (!ele) return;
 
-    if (window.innerWidth >= 992 && ele) {
-      gsap.registerPlugin(ScrollTrigger);
+    const mm = gsap.matchMedia();
 
-      const rightSections = gsap.utils.toArray(".project-sl__single");
+    mm.add("(min-width: 992px)", () => {
+      const rightSections = gsap.utils.toArray(".project-sl__single", ele);
 
-      const pin = gsap.to(rightSections, {
+      gsap.to(rightSections, {
         xPercent: -100 * (rightSections.length - 3),
         ease: "none",
         scrollTrigger: {
@@ -37,12 +38,22 @@ const ProjectMain = () => {
           markers: false,
         },
       });
+    });
 
-      return () => {
-        pin.kill();
-      };
-    }
+    return () => {
+      mm.revert();
+    };
   }, []);
+
+  const scrollCarousel = (direction: "prev" | "next") => {
+    const ele = slider.current;
+    if (!ele) return;
+    const step = 280;
+    ele.scrollBy({
+      left: direction === "next" ? step : -step,
+      behavior: "smooth",
+    });
+  };
 
   const cards = [
     {
@@ -83,29 +94,47 @@ const ProjectMain = () => {
     },
   ];
 
-  const allCards = [...cards, ...cards];
-
   return (
-    <section className="section project-sl" ref={slider}>
-      {allCards.map((card, idx) => (
-        <div className="project-sl__single" key={idx}>
-          <div className="thumb">
-            <Link href={card.href}>
-              <Image src={card.img} alt={`${card.line1} ${card.line2}`} />
-            </Link>
-          </div>
-          <div className="content">
-            <h2>
+    <>
+      <section className="section project-sl" ref={slider}>
+        {cards.map((card, idx) => (
+          <div className="project-sl__single" key={idx}>
+            <div className="thumb">
               <Link href={card.href}>
-                {card.line1}
-                <br />
-                {card.line2}
+                <Image src={card.img} alt={`${card.line1} ${card.line2}`} />
               </Link>
-            </h2>
+            </div>
+            <div className="content">
+              <h2>
+                <Link href={card.href}>
+                  {card.line1}
+                  <br />
+                  {card.line2}
+                </Link>
+              </h2>
+            </div>
           </div>
-        </div>
-      ))}
-    </section>
+        ))}
+      </section>
+      <div className="project-sl-mobile-nav d-flex d-lg-none">
+        <button
+          type="button"
+          aria-label="previous project"
+          className="slide-btn"
+          onClick={() => scrollCarousel("prev")}
+        >
+          <i className="fa-light fa-angle-left"></i>
+        </button>
+        <button
+          type="button"
+          aria-label="next project"
+          className="slide-btn"
+          onClick={() => scrollCarousel("next")}
+        >
+          <i className="fa-light fa-angle-right"></i>
+        </button>
+      </div>
+    </>
   );
 };
 

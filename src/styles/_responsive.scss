@@ -617,9 +617,9 @@
   }
 
   .cmn-banner {
-    padding: 160px 0px 100px;
+    padding: 170px 0px 90px;
     .title {
-      margin-top: -8px;
+      margin-top: 0px;
     }
   }
 
@@ -732,12 +732,34 @@
   }
 
   .project-sl {
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    margin: 0px;
+    padding: 60px 15px 40px;
+    touch-action: pan-x pan-y;
+    scrollbar-width: none;
+    &::-webkit-scrollbar {
+      display: none;
+    }
     .project-sl__single {
       padding: 0px 15px;
       max-width: 280px;
       min-width: 280px;
       width: 100%;
+      scroll-snap-align: start;
+      flex-shrink: 0;
     }
+  }
+
+  .project-sl-mobile-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 0px 15px 50px;
   }
 
   .team-m {
