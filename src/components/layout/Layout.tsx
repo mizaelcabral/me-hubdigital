@@ -190,10 +190,16 @@ const Layout = ({
         <meta httpEquiv="X-UA-Compatible" content="ie=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link
-          rel="shortcut icon"
-          href="/images/favicon.png"
-          type="image/x-icon"
+          rel="icon"
+          href="/images/favicon.png?v=2"
+          type="image/png"
         />
+        <link
+          rel="shortcut icon"
+          href="/images/favicon.png?v=2"
+          type="image/png"
+        />
+        <link rel="apple-touch-icon" href="/images/favicon.png?v=2" />
         <title>{t.meta.siteTitle}</title>
         <meta name="keywords" content={t.meta.siteKeywords} />
         <meta name="description" content={t.meta.siteDescription} />
