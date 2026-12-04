@@ -3,12 +3,12 @@ import Image from "next/image";
 import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
-import hrfive from "public/images/projects/hr-five.png";
 import hrsix from "public/images/projects/hr-six.png";
 import abblaCapa from "public/images/projects/projeto-abbla/PROJETO-ABBLA-CAPA.png";
 import quraCapa from "public/images/projects/projeto-qura/PROJETO-QURA-CAPA.png";
 import rootcareCapa from "public/images/projects/projeto-rootcare/PROJETO-ROOTCARE-CAPA.png";
 import hemplusCapa from "public/images/projects/projeto-hemplus/PROJETO-HEMPLUS-CAPA.png";
+import vitanabisCapa from "public/images/projects/projeto-vitanabis/PROJETO-VITANABIS-CAPA.png";
 import { useLanguage } from "@/context/LanguageContext";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -70,10 +70,10 @@ const ProjectMain = () => {
       line2: t.projectsMain.hemplusLine2,
     },
     {
-      href: "project-single",
-      img: hrfive,
-      line1: t.projectsMain.brandLine1,
-      line2: t.projectsMain.brandLine2,
+      href: "project-vitanabis",
+      img: vitanabisCapa,
+      line1: t.projectsMain.vitanabisLine1,
+      line2: t.projectsMain.vitanabisLine2,
     },
     {
       href: "project-single",

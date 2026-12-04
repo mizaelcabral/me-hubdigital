@@ -12,6 +12,8 @@ const en: TranslationDictionary = {
     rootcareTitle: "Medical Consultation Software — RootCare | ME Hubdigital",
     hemplusTitle:
       "Hemplus Wellness — E-commerce, Brand Identity & Labels | ME Hubdigital",
+    vitanabisTitle:
+      "Vitanabis — Corporate Website, Brand Identity & Labels | ME Hubdigital",
     blogAiTitle:
       "How AI Agents Reduce Costs in Web Operations — ME Hubdigital",
     blogAiDescription:
@@ -59,6 +61,9 @@ const en: TranslationDictionary = {
     hemplusTitle: "Hemplus Wellness",
     hemplusContent:
       "High-conversion e-commerce website development, complete visual identity creation, and product label design for the Hemplus Wellness product line.",
+    vitanabisTitle: "Vitanabis",
+    vitanabisContent:
+      "Corporate website creation, complete visual identity development, and product label design for Vitanabis's therapeutic product line.",
   },
   homeBanner: {
     softwareAi: "SOFTWARE & AI",
@@ -387,6 +392,8 @@ const en: TranslationDictionary = {
     rootcareLine2: "Telehealth App",
     hemplusLine1: "E-commerce &",
     hemplusLine2: "Visual Identity",
+    vitanabisLine1: "Corporate Site &",
+    vitanabisLine2: "Visual Identity",
     lmsLine1: "LMS Web",
     lmsLine2: "Application",
     brandLine1: "Brand Identity",
@@ -664,6 +671,57 @@ const en: TranslationDictionary = {
       {
         title: "UI/UX & E-commerce Development",
         desc: "Prototyping and engineering of hempluswellness.com focused on speed, immersive product showcases, mobile responsiveness, and high conversion.",
+      },
+    ],
+  },
+  vitanabis: {
+    h1: "Corporate Website, Brand Identity & Label Design",
+    p1: "For Vitanabis, we delivered a complete brand and digital presence project combining a solid visual identity, product label design for its therapeutic line, and the development of the vitanabis.com corporate website. Every visual detail was crafted to convey scientific rigor, human care, and regulatory trust to patients, physicians, and partners.",
+    h2: "Vitanabis Project Deliverables",
+    p2: "An integrated solution uniting branding, premium commercial product labels, and a modern, responsive corporate website.",
+    bullets: [
+      "Fast, modern corporate website structured for brand authority and SEO",
+      "Complete visual identity with custom mark, color palette, and typography system",
+      "Product label and packaging design tailored to Vitanabis's regulatory standards",
+    ],
+    metaSegment: "Industry",
+    metaSegmentVal: "Health, Wellness\n& Branding",
+    metaWebsite: "Official Website",
+    metaTech: "Deliverables",
+    metaTechVal: "Corporate Site, Visual\nIdentity & Labels",
+    overviewTitle: "Project Overview",
+    overviewP1:
+      "Operating in natural health and therapeutics demands impeccable visual communication capable of projecting clinical credibility while remaining warm and approachable. Our team built Vitanabis's visual identity from the ground up, translating its values into a versatile graphic system and highly legible labels that highlight the quality and traceability of each formulation.",
+    overviewP2:
+      "In parallel, we designed and engineered the vitanabis.com corporate website with intuitive navigation, well-structured educational content, and fast mobile performance. Aligning the physical packaging with the digital experience established a cohesive, memorable brand presence.",
+    visitBtn: "Visit Project Website",
+    quote:
+      "A consistent visual identity, well-crafted labels, and an elevated corporate website build immediate authority and strengthen trust at every brand touchpoint.",
+    quoteAuthor: "- VITANABIS TEAM",
+    resultsTitle: "Achieved Results",
+    resultsP1:
+      "The unified delivery of visual identity, proprietary labels, and the corporate portal elevated Vitanabis's positioning among prescribing physicians, patients, and distributors. Aesthetic alignment between physical bottles and the website brought clarity, professionalism, and instant brand recognition.",
+    resultsP2:
+      "With fast load times, responsive design, and an architecture ready for future content and product launches, vitanabis.com became the brand's primary institutional channel for credibility and engagement.",
+    exploreBtn: "Explore Vitanabis",
+    processSub: "Creative & Development Process",
+    processTitle: "Vitanabis Delivery Methodology",
+    processSteps: [
+      {
+        title: "Brand Diagnosis & Positioning",
+        desc: "Natural health market research and visual territory definition to position Vitanabis with clinical authority and warmth.",
+      },
+      {
+        title: "Visual Identity & Brand Guidelines",
+        desc: "Creation of logo, color palette, typography, and cohesive graphic patterns for digital and print applications.",
+      },
+      {
+        title: "Product Label & Packaging Design",
+        desc: "Visual architecture of product labels across the line focused on technical clarity, refined aesthetics, and print-ready files.",
+      },
+      {
+        title: "UI/UX & Corporate Website",
+        desc: "Development of vitanabis.com with clear information architecture, optimized performance, full responsiveness, and institutional credibility.",
       },
     ],
   },

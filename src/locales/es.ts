@@ -12,6 +12,8 @@ const es: TranslationDictionary = {
     rootcareTitle: "Software de Consulta Médica — RootCare | ME Hubdigital",
     hemplusTitle:
       "Hemplus Wellness — E-commerce, Identidad Visual y Etiquetas | ME Hubdigital",
+    vitanabisTitle:
+      "Vitanabis — Sitio Institucional, Identidad Visual y Etiquetas | ME Hubdigital",
     blogAiTitle:
       "Cómo los Agentes de IA Reducen Costos en Operaciones Web — ME Hubdigital",
     blogAiDescription:
@@ -59,6 +61,9 @@ const es: TranslationDictionary = {
     hemplusTitle: "Hemplus Wellness",
     hemplusContent:
       "Creación del sitio web e-commerce de alta conversión, desarrollo completo de identidad visual y diseño de etiquetas para la línea de productos Hemplus Wellness.",
+    vitanabisTitle: "Vitanabis",
+    vitanabisContent:
+      "Creación del sitio web institucional, desarrollo completo de identidad visual y diseño de etiquetas para la línea de productos terapéuticos de Vitanabis.",
   },
   homeBanner: {
     softwareAi: "SOFTWARE & IA",
@@ -387,6 +392,8 @@ const es: TranslationDictionary = {
     rootcareLine2: "Consulta Médica",
     hemplusLine1: "E-commerce y",
     hemplusLine2: "Identidad Visual",
+    vitanabisLine1: "Sitio Institucional y",
+    vitanabisLine2: "Identidad Visual",
     lmsLine1: "Aplicación",
     lmsLine2: "Web LMS",
     brandLine1: "Identidad",
@@ -664,6 +671,57 @@ const es: TranslationDictionary = {
       {
         title: "UI/UX y Desarrollo E-commerce",
         desc: "Prototipado e implementación de la tienda virtual hempluswellness.com enfocado en velocidad, vitrina inmersiva, diseño móvil y alta conversión.",
+      },
+    ],
+  },
+  vitanabis: {
+    h1: "Sitio Institucional, Identidad Visual y Diseño de Etiquetas",
+    p1: "Para Vitanabis desarrollamos un proyecto integral de marca y presencia digital, uniendo la creación de una identidad visual sólida, el diseño de etiquetas para su línea terapéutica y el desarrollo del sitio web institucional vitanabis.com. Cada detalle fue diseñado para comunicar rigor científico, cercanía y confianza regulatoria a pacientes, médicos y socios.",
+    h2: "Entregables del Proyecto Vitanabis",
+    p2: "Solución integrada de branding, etiquetas comerciales con acabado premium y portal institucional moderno, claro y responsivo.",
+    bullets: [
+      "Sitio web institucional moderno, veloz y estructurado para credibilidad y SEO",
+      "Identidad visual completa con símbolo propio, paleta cromática y sistema tipográfico",
+      "Diseño de etiquetas y empaques alineado con los estándares de la línea Vitanabis",
+    ],
+    metaSegment: "Segmento",
+    metaSegmentVal: "Salud, Bienestar\ny Branding",
+    metaWebsite: "Sitio Web Oficial",
+    metaTech: "Entregables",
+    metaTechVal: "Sitio Institucional, Identidad\nVisual y Etiquetas",
+    overviewTitle: "Visión General del Proyecto",
+    overviewP1:
+      "Operar en el sector de salud y terapias naturales exige una comunicación visual impecable capaz de transmitir seriedad clínica sin perder la calidez humana. Nuestro equipo construyó la identidad visual de Vitanabis desde cero, traduciendo sus valores en un sistema gráfico versátil y etiquetas de alta legibilidad que destacan la calidad de cada formulación.",
+    overviewP2:
+      "En paralelo, diseñamos y desarrollamos el sitio web institucional vitanabis.com con navegación intuitiva, contenido informativo bien jerarquizado y rendimiento optimizado para móviles. La coherencia entre los envases físicos y el entorno digital consolidó una presencia de marca memorable.",
+    visitBtn: "Visitar Sitio del Proyecto",
+    quote:
+      "Una identidad visual consistente, etiquetas bien diseñadas y un sitio institucional de alto nivel construyen autoridad inmediata y fortalecen la confianza en cada interacción con la marca.",
+    quoteAuthor: "- EQUIPO VITANABIS",
+    resultsTitle: "Resultados Alcanzados",
+    resultsP1:
+      "La entrega integrada de la identidad visual, las etiquetas propietarias y el portal institucional elevó el posicionamiento de Vitanabis ante médicos, pacientes y distribuidores. La coherencia estética entre los frascos físicos y el sitio web aportó claridad, profesionalismo y reconocimiento inmediato.",
+    resultsP2:
+      "Con carga rápida, diseño responsivo y arquitectura lista para nuevos contenidos y lanzamientos, vitanabis.com se convirtió en el principal canal institucional de credibilidad y relación de la marca.",
+    exploreBtn: "Conocer Vitanabis",
+    processSub: "Proceso Creativo y Desarrollo",
+    processTitle: "Metodología de Entrega Vitanabis",
+    processSteps: [
+      {
+        title: "Diagnóstico y Posicionamiento de Marca",
+        desc: "Estudio del mercado de salud natural y definición del territorio visual para posicionar a Vitanabis con autoridad clínica y cercanía.",
+      },
+      {
+        title: "Identidad Visual y Manual de Marca",
+        desc: "Creación de logotipo, paleta de colores, tipografía y patrones gráficos consistentes para medios digitales e impresos.",
+      },
+      {
+        title: "Diseño de Etiquetas y Empaques",
+        desc: "Estructuración visual de etiquetas para toda la línea de productos con claridad técnica, estética refinada y artes finales listos para imprenta.",
+      },
+      {
+        title: "UI/UX y Sitio Institucional",
+        desc: "Desarrollo de vitanabis.com con arquitectura clara, rendimiento optimizado, diseño responsivo completo y foco en credibilidad institucional.",
       },
     ],
   },
