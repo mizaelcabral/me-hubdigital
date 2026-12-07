@@ -14,6 +14,8 @@ const es: TranslationDictionary = {
       "Hemplus Wellness — E-commerce, Identidad Visual y Etiquetas | ME Hubdigital",
     vitanabisTitle:
       "Vitanabis — Sitio Institucional, Identidad Visual y Etiquetas | ME Hubdigital",
+    abrarioTitle:
+      "AbraRio — Sitio Institucional Asociación Cannábica | ME Hubdigital",
     blogAiTitle:
       "Cómo los Agentes de IA Reducen Costos en Operaciones Web — ME Hubdigital",
     blogAiDescription:
@@ -64,6 +66,9 @@ const es: TranslationDictionary = {
     vitanabisTitle: "Vitanabis",
     vitanabisContent:
       "Creación del sitio web institucional, desarrollo completo de identidad visual y diseño de etiquetas para la línea de productos terapéuticos de Vitanabis.",
+    abrarioTitle: "AbraRio",
+    abrarioContent:
+      "Desarrollo del sitio web institucional de AbraRio — Asociación Brasileña de Acceso al Cannabis Medicinal de Río de Janeiro, enfocado en acogida, transparencia y orientación a pacientes.",
   },
   homeBanner: {
     softwareAi: "SOFTWARE & IA",
@@ -394,6 +399,8 @@ const es: TranslationDictionary = {
     hemplusLine2: "Identidad Visual",
     vitanabisLine1: "Sitio Institucional y",
     vitanabisLine2: "Identidad Visual",
+    abrarioLine1: "Sitio Institucional",
+    abrarioLine2: "Asociación AbraRio",
     lmsLine1: "Aplicación",
     lmsLine2: "Web LMS",
     brandLine1: "Identidad",
@@ -722,6 +729,57 @@ const es: TranslationDictionary = {
       {
         title: "UI/UX y Sitio Institucional",
         desc: "Desarrollo de vitanabis.com con arquitectura clara, rendimiento optimizado, diseño responsivo completo y foco en credibilidad institucional.",
+      },
+    ],
+  },
+  abrario: {
+    h1: "Sitio Institucional para Asociación Cannábica Medicinal",
+    p1: "Para AbraRio (Asociación Brasileña de Acceso al Cannabis Medicinal de Río de Janeiro), diseñamos y desarrollamos el sitio web institucional abrario.org. La plataforma fue estructurada para comunicar con claridad su misión de acogida, orientación médica y jurídica, investigación y acceso seguro a tratamientos terapéuticos con cannabis medicinal.",
+    h2: "Entregables del Proyecto AbraRio",
+    p2: "Portal institucional moderno, accesible y confiable, diseñado para conectar a pacientes, familias, médicos y socios con la labor de la asociación.",
+    bullets: [
+      "Sitio web institucional responsivo, veloz y optimizado para buscadores (SEO)",
+      "Arquitectura de información clara sobre acogida, registro de asociados y respaldo jurídico",
+      "Experiencia digital humanizada alineada con la identidad visual y los valores de AbraRio",
+    ],
+    metaSegment: "Segmento",
+    metaSegmentVal: "Asociación Cannábica\ny Salud Medicinal",
+    metaWebsite: "Sitio Web Oficial",
+    metaTech: "Entregables",
+    metaTechVal: "Sitio Institucional,\nUI/UX y Contenido",
+    overviewTitle: "Visión General del Proyecto",
+    overviewP1:
+      "Fundada en 2020 en Niterói (RJ), AbraRio es una asociación civil sin fines de lucro pionera en el acompañamiento humanizado a pacientes que necesitan cannabis medicinal para condiciones como epilepsia refractaria, autismo, Alzheimer, Parkinson, dolor crónico y ansiedad. Nuestro desafío fue traducir esa trayectoria de impacto social y logros judiciales en una presencia digital cercana, transparente y fácil de navegar.",
+    overviewP2:
+      "Desarrollamos el portal abrario.org con recorridos intuitivos para nuevos asociados, secciones institucionales sobre transparencia, alianzas y orientación médica y jurídica, además de un rendimiento optimizado para dispositivos móviles.",
+    visitBtn: "Visitar Sitio del Proyecto",
+    quote:
+      "Un portal institucional claro, accesible y humano es fundamental para llevar información segura, acogida y dignidad a pacientes y familias que buscan tratamiento.",
+    quoteAuthor: "- EQUIPO ABRARIO",
+    resultsTitle: "Resultados Alcanzados",
+    resultsP1:
+      "Con el nuevo sitio web institucional, AbraRio fortaleció su credibilidad ante asociados, profesionales de la salud, socios e instituciones públicas, centralizando información esencial sobre el proceso de afiliación, documentación necesaria y canales de atención.",
+    resultsP2:
+      "Su estructura ligera, responsiva y preparada para un crecimiento continuo consolidó a abrario.org como el principal punto de referencia digital de la asociación en Río de Janeiro y en todo Brasil.",
+    exploreBtn: "Conocer AbraRio",
+    processSub: "Proceso Creativo y Desarrollo",
+    processTitle: "Metodología de Entrega AbraRio",
+    processSteps: [
+      {
+        title: "Inmersión Institucional y Arquitectura",
+        desc: "Mapeo del recorrido de pacientes, familiares y médicos para estructurar secciones claras de acogida, respaldo jurídico y transparencia.",
+      },
+      {
+        title: "Diseño UI/UX Humanizado",
+        desc: "Creación de una interfaz cercana, accesible y de lectura cómoda en cualquier dispositivo, respetando la identidad de la asociación.",
+      },
+      {
+        title: "Desarrollo Web y Rendimiento",
+        desc: "Implementación del portal abrario.org con carga rápida, código limpio, diseño responsivo móvil y buenas prácticas de SEO.",
+      },
+      {
+        title: "Publicación y Soporte Continuo",
+        desc: "Despliegue en producción con seguridad, estabilidad y una estructura lista para actualizar noticias, campañas e informativos.",
       },
     ],
   },

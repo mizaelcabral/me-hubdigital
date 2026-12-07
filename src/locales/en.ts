@@ -14,6 +14,8 @@ const en: TranslationDictionary = {
       "Hemplus Wellness — E-commerce, Brand Identity & Labels | ME Hubdigital",
     vitanabisTitle:
       "Vitanabis — Corporate Website, Brand Identity & Labels | ME Hubdigital",
+    abrarioTitle:
+      "AbraRio — Cannabis Association Corporate Website | ME Hubdigital",
     blogAiTitle:
       "How AI Agents Reduce Costs in Web Operations — ME Hubdigital",
     blogAiDescription:
@@ -64,6 +66,9 @@ const en: TranslationDictionary = {
     vitanabisTitle: "Vitanabis",
     vitanabisContent:
       "Corporate website creation, complete visual identity development, and product label design for Vitanabis's therapeutic product line.",
+    abrarioTitle: "AbraRio",
+    abrarioContent:
+      "Development of the corporate website for AbraRio — Brazilian Association for Medical Cannabis Access in Rio de Janeiro, focused on patient care, transparency, and guidance.",
   },
   homeBanner: {
     softwareAi: "SOFTWARE & AI",
@@ -394,6 +399,8 @@ const en: TranslationDictionary = {
     hemplusLine2: "Visual Identity",
     vitanabisLine1: "Corporate Site &",
     vitanabisLine2: "Visual Identity",
+    abrarioLine1: "Corporate Website",
+    abrarioLine2: "AbraRio Association",
     lmsLine1: "LMS Web",
     lmsLine2: "Application",
     brandLine1: "Brand Identity",
@@ -722,6 +729,57 @@ const en: TranslationDictionary = {
       {
         title: "UI/UX & Corporate Website",
         desc: "Development of vitanabis.com with clear information architecture, optimized performance, full responsiveness, and institutional credibility.",
+      },
+    ],
+  },
+  abrario: {
+    h1: "Corporate Website for a Medical Cannabis Association",
+    p1: "For AbraRio (Brazilian Association for Medical Cannabis Access in Rio de Janeiro), we designed and built the corporate website abrario.org. The platform was structured to clearly communicate its mission of patient support, medical and legal guidance, research, and safe access to medical cannabis therapies.",
+    h2: "AbraRio Project Deliverables",
+    p2: "A modern, accessible, and trustworthy institutional portal built to connect patients, families, physicians, and partners with the association.",
+    bullets: [
+      "Fast, responsive corporate website optimized for search engines (SEO)",
+      "Clear information architecture covering patient onboarding, membership, and legal backing",
+      "Human-centered digital experience aligned with AbraRio's visual identity and values",
+    ],
+    metaSegment: "Industry",
+    metaSegmentVal: "Cannabis Association\n& Medical Health",
+    metaWebsite: "Official Website",
+    metaTech: "Deliverables",
+    metaTechVal: "Corporate Website,\nUI/UX & Content",
+    overviewTitle: "Project Overview",
+    overviewP1:
+      "Founded in 2020 in Niterói (RJ), AbraRio is a non-profit civil association pioneering humanized support for patients who rely on medical cannabis for conditions such as refractory epilepsy, autism, Alzheimer's, Parkinson's, chronic pain, and anxiety. Our challenge was translating this social impact and legal milestone into a welcoming, transparent, and easy-to-navigate digital presence.",
+    overviewP2:
+      "We engineered abrario.org with intuitive journeys for prospective members, institutional sections covering transparency, partnerships, and medical/legal guidance, and fast mobile performance—ensuring patients and families can find support effortlessly.",
+    visitBtn: "Visit Project Website",
+    quote:
+      "A clear, accessible, and human-centered institutional portal is essential to bring reliable information, care, and dignity to patients and families seeking treatment.",
+    quoteAuthor: "- ABRARIO TEAM",
+    resultsTitle: "Achieved Results",
+    resultsP1:
+      "With its new corporate website, AbraRio strengthened its credibility among members, healthcare professionals, partners, and public institutions by centralizing essential information on membership, required documentation, and support channels.",
+    resultsP2:
+      "Its lightweight, responsive architecture ready for ongoing growth established abrario.org as the association's primary digital reference point in Rio de Janeiro and across Brazil.",
+    exploreBtn: "Explore AbraRio",
+    processSub: "Creative & Development Process",
+    processTitle: "AbraRio Delivery Methodology",
+    processSteps: [
+      {
+        title: "Institutional Discovery & Architecture",
+        desc: "Mapping patient, family, and physician journeys to structure clear sections for care, legal backing, and transparency.",
+      },
+      {
+        title: "Human-Centered UI/UX Design",
+        desc: "Crafting a welcoming, accessible interface with comfortable readability across all devices while respecting the association's identity.",
+      },
+      {
+        title: "Web Development & Performance",
+        desc: "Engineering abrario.org with fast load times, clean code, full mobile responsiveness, and SEO best practices.",
+      },
+      {
+        title: "Launch & Ongoing Support",
+        desc: "Production deployment with security, stability, and a structure ready for ongoing news, campaigns, and updates.",
       },
     ],
   },
