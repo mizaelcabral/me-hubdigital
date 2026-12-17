@@ -18,6 +18,8 @@ const es: TranslationDictionary = {
       "AbraRio — Sitio Institucional Asociación Cannábica | ME Hubdigital",
     acolherMacaeTitle:
       "Acolher Macaé — Sitio Institucional Asociación Cannábica | ME Hubdigital",
+    acolheTitle:
+      "Acolhe Cannabis — Sitio Institucional Asociación Cannábica | ME Hubdigital",
     blogAiTitle:
       "Cómo los Agentes de IA Reducen Costos en Operaciones Web — ME Hubdigital",
     blogAiDescription:
@@ -74,6 +76,9 @@ const es: TranslationDictionary = {
     acolherMacaeTitle: "Acolher Macaé",
     acolherMacaeContent:
       "Creación del sitio web institucional de Acolher Macaé — Asociación de Apoyo y Acceso al Cannabis Medicinal en Macaé, conectando a pacientes y familias con orientación médica, respaldo jurídico y acogida humanizada.",
+    acolheTitle: "Acolhe Cannabis",
+    acolheContent:
+      "Desarrollo del sitio web institucional de la Asociación Acolhe Cannabis, con sede en Botucatu (SP), promoviendo el acceso legal, seguro y humanizado al tratamiento con cannabis medicinal.",
   },
   homeBanner: {
     softwareAi: "SOFTWARE & IA",
@@ -408,6 +413,8 @@ const es: TranslationDictionary = {
     abrarioLine2: "Asociación AbraRio",
     acolherMacaeLine1: "Sitio Institucional",
     acolherMacaeLine2: "Acolher Macaé",
+    acolheLine1: "Sitio Institucional",
+    acolheLine2: "Acolhe Cannabis",
     lmsLine1: "Aplicación",
     lmsLine2: "Web LMS",
     brandLine1: "Identidad",
@@ -838,6 +845,57 @@ const es: TranslationDictionary = {
       {
         title: "Publicación y Soporte Continuo",
         desc: "Despliegue en producción con seguridad, estabilidad y una estructura lista para actualizar contenidos, campañas y canales de atención.",
+      },
+    ],
+  },
+  acolhe: {
+    h1: "Sitio Institucional para Asociación de Cannabis Medicinal",
+    p1: "Para la Asociación Acolhe Cannabis, con sede en Botucatu (SP), diseñamos y desarrollamos el sitio web institucional acolhecannabis.org.br. La plataforma fue estructurada para comunicar con claridad su misión de promover el acceso legal, seguro, humanizado y orientado al tratamiento terapéutico con cannabis medicinal.",
+    h2: "Entregables del Proyecto Acolhe Cannabis",
+    p2: "Portal institucional moderno, educativo y cercano, diseñado para conectar a pacientes, familias, médicos prescriptores e iniciativas de educación en salud.",
+    bullets: [
+      "Sitio web institucional responsivo, veloz y optimizado para buscadores (SEO)",
+      "Recorrido estructurado para acogida de pacientes, apoyo médico y obtención legal del tratamiento",
+      "Espacio dedicado a educación en salud, cursos, charlas y atención directa al asociado",
+    ],
+    metaSegment: "Segmento",
+    metaSegmentVal: "Asociación Cannábica\ny Salud Medicinal",
+    metaWebsite: "Sitio Web Oficial",
+    metaTech: "Entregables",
+    metaTechVal: "Sitio Institucional,\nUI/UX y Contenido",
+    overviewTitle: "Visión General del Proyecto",
+    overviewP1:
+      "La Asociación Acolhe Cannabis trabaja con foco en el acompañamiento integral a pacientes y familias que buscan comprender e iniciar tratamientos con cannabis medicinal, ofreciendo conexión con médicos prescriptores asociados, seguimiento continuo de dosificación y soporte dentro de la normativa legal vigente.",
+    overviewP2:
+      "Desarrollamos el portal acolhecannabis.org.br con navegación intuitiva, lenguaje accesible y secciones institucionales enfocadas en educación en salud, eventos, orientación para nuevos asociados y canales directos de contacto en cualquier dispositivo.",
+    visitBtn: "Visitar Sitio del Proyecto",
+    quote:
+      "La información clara, la acogida humanizada y la orientación médica y legal van de la mano para garantizar un tratamiento seguro y digno a cada paciente.",
+    quoteAuthor: "- EQUIPO ACOLHE CANNABIS",
+    resultsTitle: "Resultados Alcanzados",
+    resultsP1:
+      "Con el lanzamiento del nuevo portal institucional, la Asociación Acolhe Cannabis fortaleció su presencia digital en Botucatu y en todo el estado de São Paulo, centralizando información sobre afiliación, seguimiento clínico, cursos, charlas y respaldo legal.",
+    resultsP2:
+      "Su arquitectura ligera, responsiva y preparada para un crecimiento continuo consolidó a acolhecannabis.org.br como una referencia digital de confianza para pacientes y profesionales de la salud.",
+    exploreBtn: "Conocer Acolhe Cannabis",
+    processSub: "Proceso Creativo y Desarrollo",
+    processTitle: "Metodología de Entrega Acolhe Cannabis",
+    processSteps: [
+      {
+        title: "Inmersión Institucional y Arquitectura",
+        desc: "Mapeo del recorrido de pacientes, familias y médicos para organizar secciones de acogida, apoyo médico, educación en salud y soporte legal.",
+      },
+      {
+        title: "Diseño UI/UX Humanizado",
+        desc: "Creación de una interfaz cercana, accesible y de lectura cómoda en escritorio y móvil, alineada con la identidad de Acolhe Cannabis.",
+      },
+      {
+        title: "Desarrollo Web y Rendimiento",
+        desc: "Implementación de acolhecannabis.org.br con carga rápida, código limpio, diseño responsivo completo y buenas prácticas de SEO.",
+      },
+      {
+        title: "Publicación y Soporte Continuo",
+        desc: "Despliegue en producción con seguridad, estabilidad y una estructura lista para difundir cursos, charlas e informativos.",
       },
     ],
   },

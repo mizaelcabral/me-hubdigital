@@ -18,6 +18,8 @@ const en: TranslationDictionary = {
       "AbraRio — Cannabis Association Corporate Website | ME Hubdigital",
     acolherMacaeTitle:
       "Acolher Macaé — Cannabis Association Corporate Website | ME Hubdigital",
+    acolheTitle:
+      "Acolhe Cannabis — Cannabis Association Corporate Website | ME Hubdigital",
     blogAiTitle:
       "How AI Agents Reduce Costs in Web Operations — ME Hubdigital",
     blogAiDescription:
@@ -74,6 +76,9 @@ const en: TranslationDictionary = {
     acolherMacaeTitle: "Acolher Macaé",
     acolherMacaeContent:
       "Development of the corporate website for Acolher Macaé — Association for Support and Access to Medical Cannabis in Macaé, connecting patients and families with medical guidance, legal support, and humanized care.",
+    acolheTitle: "Acolhe Cannabis",
+    acolheContent:
+      "Development of the corporate website for Associação Acolhe Cannabis, based in Botucatu (SP), promoting legal, safe, and humanized access to medical cannabis treatment.",
   },
   homeBanner: {
     softwareAi: "SOFTWARE & AI",
@@ -408,6 +413,8 @@ const en: TranslationDictionary = {
     abrarioLine2: "AbraRio Association",
     acolherMacaeLine1: "Corporate Website",
     acolherMacaeLine2: "Acolher Macaé",
+    acolheLine1: "Corporate Website",
+    acolheLine2: "Acolhe Cannabis",
     lmsLine1: "LMS Web",
     lmsLine2: "Application",
     brandLine1: "Brand Identity",
@@ -838,6 +845,57 @@ const en: TranslationDictionary = {
       {
         title: "Launch & Ongoing Support",
         desc: "Production deployment with security, stability, and a structure ready for ongoing content, campaigns, and support channels.",
+      },
+    ],
+  },
+  acolhe: {
+    h1: "Corporate Website for a Medical Cannabis Association",
+    p1: "For Associação Acolhe Cannabis, based in Botucatu (SP), we designed and built the corporate website acolhecannabis.org.br. The platform was structured to clearly communicate its mission of promoting legal, safe, humanized, and guided access to medical cannabis therapy.",
+    h2: "Acolhe Cannabis Project Deliverables",
+    p2: "A modern, educational, and welcoming institutional portal built to connect patients, families, prescribing physicians, and health education initiatives.",
+    bullets: [
+      "Fast, responsive corporate website optimized for search engines (SEO)",
+      "Structured user journey for patient onboarding, medical support, and legal treatment access",
+      "Dedicated space for health education, courses, talks, and direct member assistance",
+    ],
+    metaSegment: "Industry",
+    metaSegmentVal: "Cannabis Association\n& Medical Health",
+    metaWebsite: "Official Website",
+    metaTech: "Deliverables",
+    metaTechVal: "Corporate Website,\nUI/UX & Content",
+    overviewTitle: "Project Overview",
+    overviewP1:
+      "Associação Acolhe Cannabis focuses on comprehensive care for patients and families seeking to understand and begin medical cannabis treatments, connecting them with partner prescribing physicians, continuous dosage follow-up, and guidance within current legal frameworks.",
+    overviewP2:
+      "We engineered acolhecannabis.org.br with intuitive navigation, accessible language, and institutional sections covering health education, events, new member guidance, and direct contact channels—ensuring ease of use on any device.",
+    visitBtn: "Visit Project Website",
+    quote:
+      "Clear information, humanized care, and medical and legal guidance go hand in hand to ensure safe and dignified treatment for every patient.",
+    quoteAuthor: "- ACOLHE CANNABIS TEAM",
+    resultsTitle: "Achieved Results",
+    resultsP1:
+      "With the launch of its new institutional portal, Associação Acolhe Cannabis strengthened its digital presence in Botucatu and across São Paulo state, centralizing information on membership, clinical follow-up, courses, lectures, and legal support.",
+    resultsP2:
+      "Its lightweight, responsive architecture ready for ongoing growth established acolhecannabis.org.br as a trusted digital reference for patients and healthcare professionals.",
+    exploreBtn: "Explore Acolhe Cannabis",
+    processSub: "Creative & Development Process",
+    processTitle: "Acolhe Cannabis Delivery Methodology",
+    processSteps: [
+      {
+        title: "Institutional Discovery & Architecture",
+        desc: "Mapping patient, family, and physician journeys to organize sections for care, medical support, health education, and legal guidance.",
+      },
+      {
+        title: "Human-Centered UI/UX Design",
+        desc: "Crafting a welcoming, accessible interface with comfortable readability across desktop and mobile, aligned with Acolhe Cannabis's identity.",
+      },
+      {
+        title: "Web Development & Performance",
+        desc: "Engineering acolhecannabis.org.br with fast load times, clean code, full responsiveness, and SEO best practices.",
+      },
+      {
+        title: "Launch & Ongoing Support",
+        desc: "Production deployment with security, stability, and a structure ready for publishing courses, talks, and updates.",
       },
     ],
   },
