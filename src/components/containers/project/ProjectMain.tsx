@@ -10,6 +10,7 @@ import rootcareCapa from "public/images/projects/projeto-rootcare/PROJETO-ROOTCA
 import hemplusCapa from "public/images/projects/projeto-hemplus/PROJETO-HEMPLUS-CAPA.png";
 import vitanabisCapa from "public/images/projects/projeto-vitanabis/PROJETO-VITANABIS-CAPA.png";
 import abrarioCapa from "public/images/projects/projeto-abrario/PROJETO-ABRARIO-CAPA.png";
+import acolherMacaeCapa from "public/images/projects/projeto-acolher-macae/PROJETO-ACOLHER-MACAE-CAPA.png";
 import { useLanguage } from "@/context/LanguageContext";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -92,6 +93,12 @@ const ProjectMain = () => {
       img: abrarioCapa,
       line1: t.projectsMain.abrarioLine1,
       line2: t.projectsMain.abrarioLine2,
+    },
+    {
+      href: "project-acolher-macae",
+      img: acolherMacaeCapa,
+      line1: t.projectsMain.acolherMacaeLine1,
+      line2: t.projectsMain.acolherMacaeLine2,
     },
     {
       href: "project-single",

@@ -16,6 +16,8 @@ const en: TranslationDictionary = {
       "Vitanabis — Corporate Website, Brand Identity & Labels | ME Hubdigital",
     abrarioTitle:
       "AbraRio — Cannabis Association Corporate Website | ME Hubdigital",
+    acolherMacaeTitle:
+      "Acolher Macaé — Cannabis Association Corporate Website | ME Hubdigital",
     blogAiTitle:
       "How AI Agents Reduce Costs in Web Operations — ME Hubdigital",
     blogAiDescription:
@@ -69,6 +71,9 @@ const en: TranslationDictionary = {
     abrarioTitle: "AbraRio",
     abrarioContent:
       "Development of the corporate website for AbraRio — Brazilian Association for Medical Cannabis Access in Rio de Janeiro, focused on patient care, transparency, and guidance.",
+    acolherMacaeTitle: "Acolher Macaé",
+    acolherMacaeContent:
+      "Development of the corporate website for Acolher Macaé — Association for Support and Access to Medical Cannabis in Macaé, connecting patients and families with medical guidance, legal support, and humanized care.",
   },
   homeBanner: {
     softwareAi: "SOFTWARE & AI",
@@ -401,6 +406,8 @@ const en: TranslationDictionary = {
     vitanabisLine2: "Visual Identity",
     abrarioLine1: "Corporate Website",
     abrarioLine2: "AbraRio Association",
+    acolherMacaeLine1: "Corporate Website",
+    acolherMacaeLine2: "Acolher Macaé",
     lmsLine1: "LMS Web",
     lmsLine2: "Application",
     brandLine1: "Brand Identity",
@@ -780,6 +787,57 @@ const en: TranslationDictionary = {
       {
         title: "Launch & Ongoing Support",
         desc: "Production deployment with security, stability, and a structure ready for ongoing news, campaigns, and updates.",
+      },
+    ],
+  },
+  acolherMacae: {
+    h1: "Corporate Website for a Medical Cannabis Association",
+    p1: "For Acolher Macaé (Association for Support and Access to Medical Cannabis in Macaé), we designed and built the corporate website acolhermacae.org.br. The platform was structured to clearly present the association's mission, uniting humanized care, specialized medical guidance, and legal support for patients and families.",
+    h2: "Acolher Macaé Project Deliverables",
+    p2: "A modern, accessible, and trustworthy institutional portal built to streamline access to information, member onboarding, and direct contact with the organization's team.",
+    bullets: [
+      "Fast, responsive corporate website optimized for search engines (SEO)",
+      "Clear user journeys for medical guidance, legal support, and new member registration",
+      "Warm, human-centered digital experience aligned with Acolher Macaé's visual identity and values",
+    ],
+    metaSegment: "Industry",
+    metaSegmentVal: "Cannabis Association\n& Medical Health",
+    metaWebsite: "Official Website",
+    metaTech: "Deliverables",
+    metaTechVal: "Corporate Website,\nUI/UX & Content",
+    overviewTitle: "Project Overview",
+    overviewP1:
+      "Acolher Macaé is a pioneering non-profit civil organization in the region uniting families in pursuit of health, dignity, and quality of life through medical cannabis, supporting patients with conditions such as autism, refractory epilepsy, Alzheimer's, Parkinson's, and chronic pain. Our challenge was translating this social mission into a welcoming, transparent, and easy-to-navigate digital presence.",
+    overviewP2:
+      "We structured acolhermacae.org.br with intuitive navigation, dedicated sections for its pillars of medical guidance, legal support, and patient care, plus direct support and donation channels—ensuring fast assistance on any device.",
+    visitBtn: "Visit Project Website",
+    quote:
+      "A welcoming, transparent, and accessible institutional portal brings families closer to proper care and strengthens trust at every step of the therapeutic journey.",
+    quoteAuthor: "- ACOLHER MACAÉ TEAM",
+    resultsTitle: "Achieved Results",
+    resultsP1:
+      "With its new corporate website, Acolher Macaé strengthened its digital presence across Macaé and Rio de Janeiro state, centralizing essential information on membership, clinical guidance, legal backing, and contact channels.",
+    resultsP2:
+      "With fast load times, responsive design, and an architecture ready for educational content and campaigns, acolhermacae.org.br became the organization's primary channel for patient outreach and credibility.",
+    exploreBtn: "Explore Acolher Macaé",
+    processSub: "Creative & Development Process",
+    processTitle: "Acolher Macaé Delivery Methodology",
+    processSteps: [
+      {
+        title: "Institutional Discovery & Architecture",
+        desc: "Mapping patient, family, and physician needs to structure clear sections for care, medical guidance, and legal support.",
+      },
+      {
+        title: "Human-Centered UI/UX Design",
+        desc: "Crafting a welcoming, accessible interface with comfortable readability across desktop and mobile, reflecting the association's identity.",
+      },
+      {
+        title: "Web Development & Performance",
+        desc: "Engineering acolhermacae.org.br with clean code, fast load times, full responsiveness, and SEO best practices.",
+      },
+      {
+        title: "Launch & Ongoing Support",
+        desc: "Production deployment with security, stability, and a structure ready for ongoing content, campaigns, and support channels.",
       },
     ],
   },

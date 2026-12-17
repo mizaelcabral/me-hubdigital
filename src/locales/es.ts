@@ -16,6 +16,8 @@ const es: TranslationDictionary = {
       "Vitanabis — Sitio Institucional, Identidad Visual y Etiquetas | ME Hubdigital",
     abrarioTitle:
       "AbraRio — Sitio Institucional Asociación Cannábica | ME Hubdigital",
+    acolherMacaeTitle:
+      "Acolher Macaé — Sitio Institucional Asociación Cannábica | ME Hubdigital",
     blogAiTitle:
       "Cómo los Agentes de IA Reducen Costos en Operaciones Web — ME Hubdigital",
     blogAiDescription:
@@ -69,6 +71,9 @@ const es: TranslationDictionary = {
     abrarioTitle: "AbraRio",
     abrarioContent:
       "Desarrollo del sitio web institucional de AbraRio — Asociación Brasileña de Acceso al Cannabis Medicinal de Río de Janeiro, enfocado en acogida, transparencia y orientación a pacientes.",
+    acolherMacaeTitle: "Acolher Macaé",
+    acolherMacaeContent:
+      "Creación del sitio web institucional de Acolher Macaé — Asociación de Apoyo y Acceso al Cannabis Medicinal en Macaé, conectando a pacientes y familias con orientación médica, respaldo jurídico y acogida humanizada.",
   },
   homeBanner: {
     softwareAi: "SOFTWARE & IA",
@@ -401,6 +406,8 @@ const es: TranslationDictionary = {
     vitanabisLine2: "Identidad Visual",
     abrarioLine1: "Sitio Institucional",
     abrarioLine2: "Asociación AbraRio",
+    acolherMacaeLine1: "Sitio Institucional",
+    acolherMacaeLine2: "Acolher Macaé",
     lmsLine1: "Aplicación",
     lmsLine2: "Web LMS",
     brandLine1: "Identidad",
@@ -780,6 +787,57 @@ const es: TranslationDictionary = {
       {
         title: "Publicación y Soporte Continuo",
         desc: "Despliegue en producción con seguridad, estabilidad y una estructura lista para actualizar noticias, campañas e informativos.",
+      },
+    ],
+  },
+  acolherMacae: {
+    h1: "Sitio Institucional para Asociación de Cannabis Medicinal",
+    p1: "Para Acolher Macaé (Asociación de Apoyo y Acceso al Cannabis Medicinal en Macaé), diseñamos y desarrollamos el sitio web institucional acolhermacae.org.br. La plataforma fue estructurada para presentar con claridad la misión de la asociación, uniendo acogida humanizada, orientación médica especializada y soporte jurídico para pacientes y familias.",
+    h2: "Entregables del Proyecto Acolher Macaé",
+    p2: "Portal institucional moderno, accesible y confiable, diseñado para facilitar el acceso a la información, el registro de nuevos asociados y el contacto directo con el equipo de la institución.",
+    bullets: [
+      "Sitio web institucional responsivo, veloz y optimizado para buscadores (SEO)",
+      "Recorrido claro para orientación médica, apoyo jurídico y registro de nuevos asociados",
+      "Experiencia digital cercana alineada con la identidad visual y los valores de Acolher Macaé",
+    ],
+    metaSegment: "Segmento",
+    metaSegmentVal: "Asociación Cannábica\ny Salud Medicinal",
+    metaWebsite: "Sitio Web Oficial",
+    metaTech: "Entregables",
+    metaTechVal: "Sitio Institucional,\nUI/UX y Contenido",
+    overviewTitle: "Visión General del Proyecto",
+    overviewP1:
+      "Acolher Macaé es una organización de la sociedad civil sin fines de lucro pionera en la región en la unión de familias en busca de salud, dignidad y calidad de vida mediante el Cannabis medicinal, brindando apoyo en condiciones como autismo, epilepsia refractaria, Alzheimer, Parkinson y dolor crónico. Nuestro desafío fue traducir ese propósito social en una presencia digital humana, transparente y fácil de navegar.",
+    overviewP2:
+      "Estructuramos el portal acolhermacae.org.br con navegación intuitiva, secciones dedicadas a los pilares de orientación médica, apoyo legal y acogida, además de canales directos de atención y donaciones en cualquier dispositivo.",
+    visitBtn: "Visitar Sitio del Proyecto",
+    quote:
+      "Un portal institucional cercano, transparente y accesible acerca a las familias al cuidado adecuado y fortalece la confianza en cada etapa del camino terapéutico.",
+    quoteAuthor: "- EQUIPO ACOLHER MACAÉ",
+    resultsTitle: "Resultados Alcanzados",
+    resultsP1:
+      "Con el nuevo sitio web institucional, Acolher Macaé consolidó su presencia digital en Macaé y el estado de Río de Janeiro, centralizando información esencial sobre el proceso de afiliación, orientación clínica, respaldo jurídico y canales de contacto.",
+    resultsP2:
+      "Con carga rápida, diseño responsivo y arquitectura lista para contenidos educativos y campañas, acolhermacae.org.br se convirtió en el principal canal de acogida y credibilidad de la institución.",
+    exploreBtn: "Conocer Acolher Macaé",
+    processSub: "Proceso Creativo y Desarrollo",
+    processTitle: "Metodología de Entrega Acolher Macaé",
+    processSteps: [
+      {
+        title: "Inmersión Institucional y Arquitectura",
+        desc: "Mapeo de las necesidades de pacientes, familias y médicos para estructurar secciones claras de acogida, orientación médica y soporte jurídico.",
+      },
+      {
+        title: "Diseño UI/UX Humanizado",
+        desc: "Creación de una interfaz cercana, accesible y de lectura cómoda en escritorio y móvil, reflejando la identidad de la asociación.",
+      },
+      {
+        title: "Desarrollo Web y Rendimiento",
+        desc: "Implementación de acolhermacae.org.br con código limpio, carga rápida, diseño responsivo completo y buenas prácticas de SEO.",
+      },
+      {
+        title: "Publicación y Soporte Continuo",
+        desc: "Despliegue en producción con seguridad, estabilidad y una estructura lista para actualizar contenidos, campañas y canales de atención.",
       },
     ],
   },
